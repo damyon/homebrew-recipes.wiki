@@ -6,7 +6,7 @@ I am making this beer tomorrow so I'll complete this list as I go...
 
 Here is a start:
 ## Equipment
-* 30L Coffee urn fitted with a temperature controller
+* 30L Coffee urn fitted with a temperature controller (brew king)
 * 30L Aluminium pot
 * 24L Fermenter
 * Sterilizing powder
