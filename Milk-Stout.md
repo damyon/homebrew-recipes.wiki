@@ -24,7 +24,7 @@ A milk stout is a dark beer that is sweetened with unfermentable sugar (lactose)
 * 200gm Roasted Barley (Black cracked grain)
 * 60gm Fuggles hops
 * 15gm Pride of Ringwood hops
-* 200gm Lactose
+* 150gm Lactose
 * Wyeast liquid yeast 1318
 
 ## Method
@@ -53,7 +53,7 @@ When all the starch is converted - it is time to sparge. Drain all the liquid fr
 Remove the grains from the urn, and add the liquid back. Heat the liquid to boiling and boil for 1 hour. After 30 mins add the fuggles hops in a hop sock, and with 10 mins to go, add the pride of ringwood hops in a hop sack. 
 
 ### Step 9
-Transfer the liquid to another pot that can be immersed in water, and cool the liquid as quick as you can (2 bags of ice in the laundry sink and sit the big pot in the middle works for me). 
+Transfer the liquid to another pot that can be immersed in water, add the lactose, and cool the liquid as quick as you can (2 bags of ice in the laundry sink and sit the big pot in the middle works for me). 
 
 ### Step 10
 Get the fermenter ready for the cooled wort. Put the tap in the bottom with the filter thingo in. Pour the cooled liquid from the pot to the fermenter. Try not to spill any (I spilled about 4 litres today - what a mess). Top up with clean water to 23L, pitch the yeast and seal it.
