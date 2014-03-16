@@ -13,6 +13,7 @@ A milk stout is a dark beer that is sweetened with unfermentable sugar (lactose)
 * Colander
 * 20L keg
 * 10L keg
+* 2 bags of ice
 
 ## Ingredients
 * 4kg Pale Malt
