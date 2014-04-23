@@ -42,6 +42,8 @@ Take yeast out of fridge and break the inner satchet (hit it), then sterilize th
 ### Step 4
 Heat 2L of water for every 1L of grain to 40C. Add the grains. With temperature controller set to 39C - keep stirring the grains every few minutes for 20 mins.
 
+![Empty Urn (with false bottom and temp gauge).](https://raw.githubusercontent.com/damyon/homebrew-recipes/master/images/IMGP8310.JPG)
+
 ### Step 5
 Very slowly increase temp on temperature controller to 60C and keep stirring the hot plate, then creep it up until the wort is between 65C and 68C, when it's stable leave it set to 65C. Keep stirring this and leave it at this temp for 1 hour.
 
