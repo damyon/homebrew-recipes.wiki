@@ -37,7 +37,7 @@ Crush all grains into a large grain bag. The crushing plate should be wide enoug
 Sterilize everything - this means stirring spoon, tubes, pots, jugs, fermenter, air lock
 
 ### Step 3
-Take yeast out of fridge and shake it, then sterilize the packet.
+Take yeast out of fridge and break the inner satchet (hit it), then sterilize the packet.
 
 ### Step 4
 Heat 2L of water for every 1L of grain to 40C. Add the grains. With temperature controller set to 39C - keep stirring the grains every few minutes for 20 mins.
@@ -49,16 +49,16 @@ Very slowly increase temp on temperature controller to 60C and keep stirring the
 Test the wort to see if all the starch has been converted to sugar. To do this, take a little wort, put it on a white plate and add some iodine (betadine from medicine cabinet will do). If the liquid turns black - it needs more time. 
 
 ### Step 7
-When all the starch is converted - it is time to sparge. Put the large pot under the urn to catch drips, and drain the liquid into a jug, then pour the liquid back into the top of the urn. Do this gently so the grain forms a bed, and the filters the liquid. Continue until there are no "bits" in the wort coming out the bottom. Add 6 L of fresh water and drain all the liquid into the big pot. Remove the grains (you should be able to just pull out the entire bag). Return all the liquid to the urn for boiling (syphon it - don't pour hot liquid and risk spilling the lot). 
+When all the starch is converted - it is time to sparge. Put the large pot under the urn to catch drips, and drain some liquid into a jug, then pour the liquid back into the top of the urn. Do this gently so the grain forms a bed, and the filters the liquid. Continue until there are no "bits" in the wort coming out the bottom. Add 6 L of fresh water and drain all the liquid into the big pot. Remove the grains (you should be able to just pull out the entire bag).
 
 ### Step 8
-Remove the grains from the urn, and add the liquid back. Heat the liquid to boiling and boil for 1 hour. After 30 mins add the fuggles hops in a hop sock, and with 10 mins to go, add the pride of ringwood hops in a hop sack. 
+Heat the liquid to boiling (set 96.5C) and boil for 1 hour. After 30 mins add the fuggles hops in a hop sock, and with 10 mins to go, add the pride of ringwood hops in a hop sock + a whirlflock tablet. 
 
 ### Step 9
-Put the cooling coil (sterilized) into the urn and pass water through it to drop the temperature.
+Put the cooling coil (sterilized) into the urn and pass water through it to drop the temperature to about 45C (adding more cold water will drop it the rest of the way).
 
 ### Step 10
-Get the fermenter ready for the cooled wort. Put the tap in the bottom with the filter thingo in. Pour the cooled liquid from the urn to the fermenter (use the tap - don't try and pour it). Top up with clean water to 23L, pitch the yeast and seal it.
+Get the fermenter ready for the cooled wort. Put the tap in the bottom with the filter thingo in. Put the body booster and dextrose in the fermenter. Pour the cooled liquid from the urn to the fermenter (use the tap - don't try and pour it all at once). Top up with clean water to 23L, pitch the yeast and seal it.
 
 ### Step 11
 Clean everything - do it now - don't leave it till the ants come.
