@@ -48,6 +48,7 @@ Set temp to 66.5 on temp controller, and keep taking liquid out of the tap and b
 
 ### Step 5
 Test the wort to see if all the starch has been converted to sugar. To do this, take a little wort, put it on a white plate and add some iodine (betadine from medicine cabinet will do). If the liquid turns black - it needs more time. 
+
 ![Betadine test for starch.](https://raw.githubusercontent.com/damyon/homebrew-recipes/master/images/IMGP8315.JPG)
 
 ### Step 6
