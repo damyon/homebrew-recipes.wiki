@@ -2,4 +2,4 @@ This is a collection of homebrew recipes that I will update and improve each tim
 
 List of recipes:
 * [[Milk Stout]]
-* [Mars Bar Stout]
+* [[Mars Bar Stout]]
